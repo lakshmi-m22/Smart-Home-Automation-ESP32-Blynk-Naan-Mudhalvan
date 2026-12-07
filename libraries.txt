@@ -1,0 +1,15 @@
+# Wokwi Library List
+# See https://docs.wokwi.com/guides/libraries
+
+# Automatically added based on includes:
+DHT sensor library
+LiquidCrystal I2C
+
+Servo
+BlynkESP32_BT_WF
+Blynk
+ESP32_easy_wifi_data
+WiFi
+ESP32Servo
+WiFiWire
+LiquidCrystalWired
